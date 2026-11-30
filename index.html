@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>DEBRECEN 8 BIT — Kossuth tér</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="A tiny 8-bit walk through Debrecen's main square, built from photo references.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="cabinet">
+    <div class="marquee">
+      <span class="led"></span>
+      <span class="title">DEBRECEN <b>8&nbsp;BIT</b></span>
+      <span class="sub">KOSSUTH TÉR · 1991</span>
+    </div>
+
+    <div class="screen" id="screen">
+      <canvas id="game" width="480" height="270" aria-label="Debrecen 8 bit game screen"></canvas>
+      <div class="crt" aria-hidden="true"></div>
+      <div id="loader" class="loader">
+        <span>PIXELING THE CITY…</span>
+        <div class="bar"><i></i></div>
+      </div>
+    </div>
+
+    <div class="hints">
+      <span><kbd>←↑↓→</kbd>/<kbd>WASD</kbd> move</span>
+      <span><kbd>E</kbd> interact</span>
+      <span><kbd>SHIFT</kbd> run</span>
+      <span><kbd>M</kbd> map</span>
+      <span><kbd>P</kbd> menu</span>
+      <span class="sound" id="soundHint">click for sound</span>
+    </div>
+  </main>
+
+  <div class="touch" id="touch" hidden>
+    <div class="dpad">
+      <button data-dir="up" aria-label="up">▲</button>
+      <button data-dir="left" aria-label="left">◀</button>
+      <button data-dir="down" aria-label="down">▼</button>
+      <button data-dir="right" aria-label="right">▶</button>
+    </div>
+    <div class="tbtns">
+      <button data-act="map" class="small" aria-label="map">MAP</button>
+      <button data-act="act" aria-label="interact">E</button>
+    </div>
+  </div>
+
+  <script src="js/font.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/art.js"></script>
+  <script src="js/world.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/quest.js"></script>
+</body>
+</html>
